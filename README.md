@@ -75,3 +75,19 @@ Don't forget to bind the "activate widget" to a global shortcut so you can trigg
 ## Finish cue
 
 The alert sound is bundled in the repository at `contents/sounds/alarm-clock-elapsed.oga` and played using `pw-play` or `paplay`. You can customize or replace this file with any audio file of your choice. If playback of the bundled file fails, the player tries the system sound at `/usr/share/sounds/freedesktop/stereo/alarm-clock-elapsed.oga`.
+
+## Package for KDE Store
+
+From the repository root, build a ZIP-format `.plasmoid` from the committed files:
+
+```sh
+git archive --format=zip --output=../klean-timer-1.0.0.plasmoid HEAD metadata.json contents LICENSE
+```
+
+Use the version in `metadata.json` for the archive filename. The package excludes development scripts, tests and screenshots. Test it using a separate Plasma user account without the development symlink:
+
+```sh
+kpackagetool6 --type Plasma/Applet --install ../klean-timer-1.0.0.plasmoid
+```
+
+Before uploading to [KDE Store](https://store.kde.org/), confirm the redistribution terms and any attribution requirements for the bundled sound and icons.
