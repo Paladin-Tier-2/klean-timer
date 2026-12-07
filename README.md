@@ -5,7 +5,7 @@ A compact countdown widget for KDE Plasma 6. I made it because I couldn't find a
 <p align="center">
   <img src="screenshots/popup-editing-vector.svg" width="200" />
   &nbsp;&nbsp;
-  <img src="screenshots/popup-running-vecotor.svg" width="200" />
+  <img src="screenshots/popup-running-vector.svg" width="200" />
 </p>
 
 <p align="center">
