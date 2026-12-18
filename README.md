@@ -51,7 +51,7 @@ ln -sfn "$(pwd)" ~/.local/share/plasma/plasmoids/com.eko.kleantimer
 > [!WARNING]
 > **Never** run `kpackagetool6 --upgrade .` if the applet is installed as a symlink. `kpackagetool6` follows directory symlinks during package uninstallation/upgrade and will nuke the repo. When developing with a symlink, use `./reload.sh`- it just restarts the plasmashell.
 
-### Option B: Static Install
+### Option B: Static
 
 To install as an isolated package copy:
 
@@ -60,6 +60,9 @@ git clone https://github.com/Paladin-Tier-2/klean-timer.git
 cd klean-timer
 kpackagetool6 --type Plasma/Applet --install .
 ```
+### Option C: Install from KDE Store
+
+[Download from KDE store](https://store.kde.org/p/2383691/)
 
 ---
 
